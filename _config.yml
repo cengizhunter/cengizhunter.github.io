@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Cengiz Avcı"
 title_separator          : "-"
 name                     : &name "Cengiz Avcı"
-description              : &description "Cengiz Avcı"
+description              : &description "Cengiz Avcı — Founding AI Engineer at globeholder.ai"
 url                      : https://cengizhunter.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "academicpages/academicpages.github.io"
@@ -57,7 +57,7 @@ yandex_site_verification :
 
 # Social Sharing
 twitter:
-  username               : &cengiz_hunter
+  username               :
 facebook:
   username               :
   app_id                 :
@@ -81,14 +81,14 @@ analytics:
 # Site Author
 author:
   name             : "Cengiz Avcı"
-  avatar           : "11.png"
-  bio              : "Geomatics Engineer"
-  location         : "Istanbul / Turkey"
+  avatar           : "profile.png"
+  bio              : "Founding AI Engineer @ globeholder.ai"
+  location         :
   employer         :
-  pubmed           : 
-  googlescholar    : 
-  email            : avcice16@itu.edu.tr
-  researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
+  pubmed           :
+  googlescholar    :
+  email            : cengiz@globeholder.ai
+  researchgate     :
   uri              :
   bitbucket        :
   codepen          :
@@ -100,20 +100,20 @@ author:
   google_plus      :
   keybase          :
   instagram        :
-  impactstory      : #"https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
-  lastfm           : 
+  impactstory      :
+  lastfm           :
   linkedin         : "cengiz-hunter"
-  orcid            : https://orcid.org/my-orcid?orcid=0000-0002-6515-1059
+  orcid            : "https://orcid.org/0000-0002-6515-1059"
   pinterest        :
   soundcloud       :
-  stackoverflow    : # http://stackoverflow.com/users/123456/username
+  stackoverflow    :
   steam            :
   tumblr           :
-  twitter          : "cengiz_hunter"
+  twitter          :
   vine             :
   weibo            :
   xing             :
-  youtube          : 
+  youtube          :
   wikipedia        :
 
 
