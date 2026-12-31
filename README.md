@@ -1,6 +1,6 @@
 # cengizhunter.github.io
 
-Personal site of Cengiz Avci. Plain static HTML/CSS/JS on GitHub Pages, no build step.
+Personal site of Cengiz Avcı. Plain static HTML/CSS/JS on GitHub Pages, no build step.
 
 - `index.html`: home page
 - `assets/css/site.css`, `assets/js/site.js`: styles, theme (follows the system by default), contour animation
